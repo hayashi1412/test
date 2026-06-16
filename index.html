@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haruka Sato — 心に届く体験を、コードで紡ぐ</title>
+  <meta name="description" content="恋愛をテーマにした感情設計を得意とするフロントエンドエンジニアのポートフォリオ">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Sans+JP:wght@300;400;500;700&family=Shippori+Mincho:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <canvas id="petals" aria-hidden="true"></canvas>
+
+  <header class="header" id="header">
+    <a href="#" class="logo">
+      <span class="logo-mark">♡</span>
+      <span class="logo-text">Haruka Sato</span>
+    </a>
+    <nav class="nav" aria-label="メインナビゲーション">
+      <a href="#about">About</a>
+      <a href="#philosophy">Philosophy</a>
+      <a href="#works">Works</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-toggle" aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="hero-orb hero-orb--1"></div>
+        <div class="hero-orb hero-orb--2"></div>
+        <div class="hero-orb hero-orb--3"></div>
+        <div class="hero-ring"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-eyebrow reveal">Frontend Engineer / UI Designer</p>
+        <h1 class="hero-title reveal">
+          <span class="hero-title-line">心に届く</span>
+          <span class="hero-title-line hero-title-line--accent">体験を、</span>
+          <span class="hero-title-line">コードで紡ぐ。</span>
+        </h1>
+        <p class="hero-desc reveal">
+          恋愛のように——一瞬のときめきから、長く続く信頼まで。<br>
+          感情をデザインし、技術で形にするクリエイターです。
+        </p>
+        <div class="hero-cta reveal">
+          <a href="#works" class="btn btn--primary">作品を見る</a>
+          <a href="#contact" class="btn btn--ghost">お問い合わせ</a>
+        </div>
+      </div>
+      <div class="hero-scroll reveal">
+        <span>Scroll</span>
+        <div class="hero-scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-label reveal">About</div>
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <div class="about-frame">
+              <div class="about-portrait">
+                <div class="about-portrait-inner">
+                  <span class="about-initial">H</span>
+                </div>
+              </div>
+              <div class="about-frame-deco about-frame-deco--tl"></div>
+              <div class="about-frame-deco about-frame-deco--br"></div>
+            </div>
+            <blockquote class="about-quote reveal">
+              <p>「好き」は、設計できる。</p>
+            </blockquote>
+          </div>
+          <div class="about-text reveal">
+            <h2 class="section-title">佐藤 遥 <span class="text-muted">/ Haruka Sato</span></h2>
+            <p class="about-lead">
+              東京を拠点に活動するフロントエンドエンジニア。恋愛アプリやブランディングサイトを中心に、
+              <em>感情の動き</em>をUIに落とし込むことを専門としています。
+            </p>
+            <p>
+              心理学とデザインの知見を活かし、ユーザーの「ときめき」「安心感」「期待感」を
+              インタラクションの細部まで設計。美しさだけでなく、心が動く瞬間を大切にしています。
+            </p>
+            <ul class="about-stats">
+              <li>
+                <span class="stat-num" data-count="5">0</span>
+                <span class="stat-label">年の経験</span>
+              </li>
+              <li>
+                <span class="stat-num" data-count="32">0</span>
+                <span class="stat-label">プロジェクト</span>
+              </li>
+              <li>
+                <span class="stat-num" data-count="98">0</span>
+                <span class="stat-label">満足度 %</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy -->
+    <section class="section philosophy" id="philosophy">
+      <div class="container">
+        <div class="section-label reveal">Philosophy</div>
+        <h2 class="section-title section-title--center reveal">恋愛から学んだ、<br>3つのデザイン原則</h2>
+        <div class="philosophy-cards">
+          <article class="philosophy-card reveal">
+            <div class="philosophy-card-num">01</div>
+            <div class="philosophy-card-icon">✦</div>
+            <h3>First Impression</h3>
+            <p>出会いの0.3秒。ヒーロー画面の一瞬で、世界観と信頼を伝える。余白・タイポグラフィ・動きの調和が、第一印象を決めます。</p>
+          </article>
+          <article class="philosophy-card reveal">
+            <div class="philosophy-card-num">02</div>
+            <div class="philosophy-card-icon">♡</div>
+            <h3>Emotional Rhythm</h3>
+            <p>恋のように、緩急がある体験が記憶に残る。スクロールのリズム、マイクロインタラクション、音なき演出で感情の波を設計します。</p>
+          </article>
+          <article class="philosophy-card reveal">
+            <div class="philosophy-card-num">03</div>
+            <div class="philosophy-card-icon">∞</div>
+            <h3>Lasting Trust</h3>
+            <p>派手さより、続く関係性。アクセシビリティ、パフォーマンス、保守性——見えない配慮が、長く愛されるプロダクトを支えます。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Works -->
+    <section class="section works" id="works">
+      <div class="container">
+        <div class="section-label reveal">Selected Works</div>
+        <h2 class="section-title reveal">ときめきを形にした、<br>代表作品</h2>
+        <div class="works-list">
+          <article class="work-item reveal" data-tilt>
+            <div class="work-visual work-visual--1">
+              <div class="work-visual-overlay">
+                <span class="work-tag">Dating App</span>
+              </div>
+            </div>
+            <div class="work-info">
+              <span class="work-year">2025</span>
+              <h3 class="work-title">Bloom — マッチングアプリ UI リデザイン</h3>
+              <p>出会いの瞬間の高揚感を、グラデーションとスワイプアニメーションで表現。DAU 40% 向上を達成。</p>
+              <ul class="work-tech">
+                <li>React Native</li>
+                <li>Figma</li>
+                <li>Reanimated</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="work-item work-item--reverse reveal" data-tilt>
+            <div class="work-visual work-visual--2">
+              <div class="work-visual-overlay">
+                <span class="work-tag">Brand LP</span>
+              </div>
+            </div>
+            <div class="work-info">
+              <span class="work-year">2024</span>
+              <h3 class="work-title">Éclat — ウェディングブランド LP</h3>
+              <p>花嫁の感情曲線に沿ったストーリーテリング。スクロール連動の花びら演出で、CVR 2.8倍を記録。</p>
+              <ul class="work-tech">
+                <li>Next.js</li>
+                <li>GSAP</li>
+                <li>Three.js</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="work-item reveal" data-tilt>
+            <div class="work-visual work-visual--3">
+              <div class="work-visual-overlay">
+                <span class="work-tag">SaaS</span>
+              </div>
+            </div>
+            <div class="work-info">
+              <span class="work-year">2024</span>
+              <h3 class="work-title">Lumière — カップル向け記念日管理</h3>
+              <p>「特別な日」を視覚的に祝うダッシュボード。温かみのあるダークモードと、繊細な通知デザイン。</p>
+              <ul class="work-tech">
+                <li>Vue 3</li>
+                <li>TypeScript</li>
+                <li>Tailwind</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="skills-layout">
+          <div class="skills-intro reveal">
+            <div class="section-label">Skills</div>
+            <h2 class="section-title">技術と感性の<br>バランス</h2>
+            <p>フロントエンドの実装力と、感情を読み解くデザイン思考の両方を武器に、プロダクト全体の体験品質を高めます。</p>
+          </div>
+          <div class="skills-grid reveal">
+            <div class="skill-group">
+              <h3>Frontend</h3>
+              <ul class="skill-tags">
+                <li>HTML / CSS</li>
+                <li>JavaScript</li>
+                <li>TypeScript</li>
+                <li>React</li>
+                <li>Next.js</li>
+                <li>Vue.js</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3>Design</h3>
+              <ul class="skill-tags">
+                <li>Figma</li>
+                <li>UI/UX</li>
+                <li>Motion Design</li>
+                <li>Design System</li>
+                <li>Prototyping</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3>Others</h3>
+              <ul class="skill-tags">
+                <li>Git</li>
+                <li>Storybook</li>
+                <li>Web Accessibility</li>
+                <li>Performance</li>
+                <li>Agile</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="skills-bar reveal">
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>UI Implementation</span><span>95%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="95"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>Motion & Interaction</span><span>90%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>Emotional Design</span><span>92%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="92"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="contact-bg" aria-hidden="true">
+        <div class="contact-heart contact-heart--1">♡</div>
+        <div class="contact-heart contact-heart--2">♡</div>
+        <div class="contact-heart contact-heart--3">♡</div>
+      </div>
+      <div class="container">
+        <div class="contact-inner reveal">
+          <div class="section-label">Contact</div>
+          <h2 class="section-title section-title--center">一緒に、<br>心が動くものを。</h2>
+          <p class="contact-desc">
+            新規プロジェクトのご相談、お仕事のご依頼など、お気軽にどうぞ。<br>
+            通常2営業日以内にご返信いたします。
+          </p>
+          <a href="mailto:hello@haruka-sato.dev" class="btn btn--primary btn--large">
+            hello@haruka-sato.dev
+          </a>
+          <div class="contact-links">
+            <a href="#" class="contact-link" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+            <a href="#" class="contact-link" aria-label="X (Twitter)">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" class="contact-link" aria-label="note">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17 3H7c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H7V5h10v14z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Haruka Sato. Crafted with <span class="footer-heart">♡</span></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
